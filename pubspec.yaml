@@ -1,0 +1,53 @@
+name: appeven
+description: Application Flutter de gestion d'événements en temps réel.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.0
+
+  # HTTP client
+  dio: ^5.4.0
+
+  # WebSocket
+  socket_io_client: ^2.0.3+1
+
+  # Local storage
+  shared_preferences: ^2.2.2
+
+  # JSON serialization (runtime)
+  json_annotation: ^4.8.1
+
+  # Dates en français
+  intl: ^0.20.2
+
+  # Logs développeur
+  logger: ^2.1.0
+
+  # Variables d'environnement (.env)
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # JSON serialization (code generation)
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.7
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
